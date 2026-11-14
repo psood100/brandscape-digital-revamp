@@ -26,7 +26,7 @@ const Navigation = () => {
             <img 
               src="/lovable-uploads/ab7aac31-80e9-4d23-a35f-8773a90a9640.png" 
               alt="TANIV Group Logo" 
-              className="h-12 w-auto brightness-0 invert"
+              className="h-12 w-auto shrink-0 brightness-0 invert"
             />
           </Link>
 

@@ -12,7 +12,7 @@ const Footer = () => {
             <div className="flex items-center mb-4">
               <div className="text-2xl font-bold">
                 {/* <span> {img} </span> */}
-                <img className="h-8 w-auto invert brightness-0" src={img} alt="logo"></img>
+                <img className="h-8 w-auto shrink-0 invert brightness-0" src={img} alt="logo"></img>
                  
               </div>
             </div>
