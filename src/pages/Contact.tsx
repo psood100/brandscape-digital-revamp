@@ -64,7 +64,7 @@ const Contact = () => {
       icon: Phone,
       title: "Phone",
       content: "+91 7874 555 000",
-      description: "Mon - Fri: 10:30 AM - 6:00 PM"
+      description: "Mon - Sat: 10:30 AM - 6:00 PM"
     },
     {
       icon: Mail,
@@ -82,7 +82,23 @@ const Contact = () => {
       icon: MapPin,
       title: "Office",
       content: "India , UAE , Africa",
-      description: "Visit us for in-person consultations"
+      description: (
+        <>
+          <span className="block text-foreground mb-1">
+            Office No. W/501, Siddhraj Z Square
+            <br />
+            Kudasan, Gandhinagar, Gujarat
+          </span>
+          <a
+            href="https://share.google/yoaGCM9rzVYYSW5YE"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block text-business-blue underline underline-offset-4 hover:text-business-navy"
+          >
+            View on Google Maps
+          </a>
+        </>
+      )
     },
     {
       icon: MessageCircle,
@@ -98,7 +114,7 @@ const Contact = () => {
     { day: "Wednesday", hours: "10:30 AM - 6:00 PM" },
     { day: "Thursday", hours: "10:30 AM - 6:00 PM" },
     { day: "Friday", hours: "10:30 AM - 6:00 PM" },
-    { day: "Saturday",hours:"Closed"},
+    { day: "Saturday", hours: "10:30 AM - 6:00 PM" },
     { day: "Sunday", hours:"Closed"  }
   ];
 

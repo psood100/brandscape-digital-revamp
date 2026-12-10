@@ -108,7 +108,7 @@ const Footer = () => {
             
             <div className="mt-6">
               <h4 className="font-semibold mb-2">Business Hours</h4>
-              <p className="text-sm text-gray-300">Mon - Fri: 10:30 AM - 6:00 PM <br/>( Appointment Only )</p>
+              <p className="text-sm text-gray-300">Mon - Sat: 10:30 AM - 6:00 PM</p>
             </div>
           </div>
         </div>
